@@ -9434,6 +9434,15 @@
   "confirmedAt": 1795571284,
   "channel": "channel:3356970387"
  },
+ "1572572": {
+  "sport": "badminton",
+  "match": "RICHARDO vs MERKLE",
+  "tournament": "Syed Modi India International 2026",
+  "event": "Men's Singles",
+  "start": 1795936800,
+  "confirmedAt": 1795910495,
+  "channel": "channel:3681698340"
+ },
  "1572574": {
   "sport": "badminton",
   "match": "JOLLY/PULLELA vs LAMBERT/POGNANTE",
@@ -9451,6 +9460,15 @@
   "start": 1795776000,
   "confirmedAt": 1795744039,
   "channel": "channel:3356970387"
+ },
+ "1572578": {
+  "sport": "badminton",
+  "match": "JOLLY/PULLELA vs MEIDA/NASTINE",
+  "tournament": "Syed Modi India International 2026",
+  "event": "Women's Doubles",
+  "start": 1795942800,
+  "confirmedAt": 1795910495,
+  "channel": "channel:3681698340"
  },
  "1572581": {
   "sport": "badminton",
@@ -9659,6 +9677,15 @@
   "confirmedAt": 1795837618,
   "channel": "channel:3681698340"
  },
+ "1572627": {
+  "sport": "badminton",
+  "match": "WEE/GOBI vs HIDAYATULLAH/NASTINE",
+  "tournament": "Syed Modi India International 2026",
+  "event": "Mixed Doubles",
+  "start": 1795933800,
+  "confirmedAt": 1795910495,
+  "channel": "channel:3681698340"
+ },
  "1572628": {
   "sport": "badminton",
   "match": "KETKLIENG vs UPADHYAYA",
@@ -9812,6 +9839,15 @@
   "confirmedAt": 1795661896,
   "channel": "channel:3681698340"
  },
+ "1572658": {
+  "sport": "badminton",
+  "match": "INDRA/JOAQUIN vs NA/WANG",
+  "tournament": "Syed Modi India International 2026",
+  "event": "Men's Doubles",
+  "start": 1795939800,
+  "confirmedAt": 1795910495,
+  "channel": "channel:3681698340"
+ },
  "1572661": {
   "sport": "badminton",
   "match": "TEH vs ROY",
@@ -9865,6 +9901,15 @@
   "start": 1795773000,
   "confirmedAt": 1795744031,
   "channel": "channel:3356970387"
+ },
+ "1572670": {
+  "sport": "badminton",
+  "match": "KATETHONG vs SHARMA",
+  "tournament": "Syed Modi India International 2026",
+  "event": "Women's Singles",
+  "start": 1795945800,
+  "confirmedAt": 1795910495,
+  "channel": "channel:3681698340"
  },
  "1572672": {
   "sport": "badminton",
