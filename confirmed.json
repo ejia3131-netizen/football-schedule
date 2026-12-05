@@ -12595,7 +12595,8 @@
   "match": "Barcelona vs Celta Vigo",
   "competition": "LaLiga",
   "start": 1796500800,
-  "confirmedAt": 1796474841
+  "confirmedAt": 1796474841,
+  "channel": "channel:4294986195"
  },
  "0QrBOg5F": {
   "match": "Brentford vs Manchester City",
