@@ -13013,5 +13013,11 @@
   "start": 1796760000,
   "confirmedAt": 1796695786,
   "channel": "channel:4294986195"
+ },
+ "2BEZlZ4D": {
+  "match": "Arsenal vs Real Madrid",
+  "competition": "Champions League - League phase",
+  "start": 1796846400,
+  "confirmedAt": 1796736314
  }
 }
