@@ -12617,7 +12617,8 @@
   "match": "Barcelona vs Manchester City",
   "competition": "Champions League - League phase",
   "start": 1796760000,
-  "confirmedAt": 1796695778
+  "confirmedAt": 1796695778,
+  "channel": "channel:4333906444"
  },
  "tQRcsIxh": {
   "match": "Manchester Utd vs RB Leipzig",
