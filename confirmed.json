@@ -12624,7 +12624,8 @@
   "match": "Manchester Utd vs RB Leipzig",
   "competition": "Champions League - League phase",
   "start": 1796760000,
-  "confirmedAt": 1796695783
+  "confirmedAt": 1796695783,
+  "channel": "channel:4375685324"
  },
  "QsgOBBUG": {
   "match": "Aston Villa vs PSG",
