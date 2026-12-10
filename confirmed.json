@@ -10384,7 +10384,8 @@
   "event": "Mixed Doubles - Group A",
   "start": 1796899200,
   "confirmedAt": 1796697781,
-  "channel": "channel:3356970387"
+  "channel": "channel:3356970387",
+  "sooka_url": "https://sooka.my/live-video/channel/4fDjqPxWwRvwVB67f5QjVt"
  },
  "1580789": {
   "sport": "badminton",
@@ -10572,7 +10573,8 @@
   "event": "Women's Singles - Group A",
   "start": 1796896200,
   "confirmedAt": 1796697781,
-  "channel": "channel:3356970387"
+  "channel": "channel:3356970387",
+  "sooka_url": "https://sooka.my/live-video/channel/4fDjqPxWwRvwVB67f5QjVt"
  },
  "1580831": {
   "sport": "badminton",
