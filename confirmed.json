@@ -10339,6 +10339,24 @@
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/live-video/channel/415SnQt4cuQftXr3P3foN4"
  },
+ "1580775": {
+  "sport": "badminton",
+  "match": "YAMAGUCHI vs WANG",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Singles",
+  "start": 1797042000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
+ "1580776": {
+  "sport": "badminton",
+  "match": "CHEN vs MIYAZAKI",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Singles",
+  "start": 1797048000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
  "1580777": {
   "sport": "badminton",
   "match": "GICQUEL/DELRUE vs KOGA/SAITO",
@@ -10367,6 +10385,24 @@
   "confirmedAt": 1796697781,
   "channel": "channel:3356970387",
   "sooka_url": "https://sooka.my/live-video/channel/4fDjqPxWwRvwVB67f5QjVt"
+ },
+ "1580781": {
+  "sport": "badminton",
+  "match": "FARHAN vs CHOU",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Singles",
+  "start": 1797072000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
+ "1580782": {
+  "sport": "badminton",
+  "match": "ANTONSEN vs SEN",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Singles",
+  "start": 1797078000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
  },
  "1580783": {
   "sport": "badminton",
@@ -10467,6 +10503,33 @@
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/live-video/channel/415SnQt4cuQftXr3P3foN4"
  },
+ "1580795": {
+  "sport": "badminton",
+  "match": "FENG/HUANG vs KOGA/SAITO",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Mixed Doubles",
+  "start": 1797051000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
+ "1580796": {
+  "sport": "badminton",
+  "match": "PRATIWI/RAMADHANTI vs LIU/TAN",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Doubles",
+  "start": 1797069000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
+ "1580797": {
+  "sport": "badminton",
+  "match": "CHRISTIANSEN/BØJE vs GICQUEL/DELRUE",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Mixed Doubles",
+  "start": 1797066000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
  "1580798": {
   "sport": "badminton",
   "match": "JIANG/WEI vs KOGA/SAITO",
@@ -10516,6 +10579,15 @@
   "confirmedAt": 1796912688,
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/channel/Astro-Badminton/415SnQt4cuQftXr3P3foN4/62198750"
+ },
+ "1580803": {
+  "sport": "badminton",
+  "match": "BAEK/LEE vs FUKUSHIMA/MATSUMOTO",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Doubles",
+  "start": 1797075000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
  },
  "1580804": {
   "sport": "badminton",
@@ -10637,6 +10709,15 @@
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/channel/Astro-Badminton/415SnQt4cuQftXr3P3foN4/62198750"
  },
+ "1580817": {
+  "sport": "badminton",
+  "match": "GOH/IZZUDDIN vs CHEN/LIU",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Doubles",
+  "start": 1797045000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
+ },
  "1580818": {
   "sport": "badminton",
   "match": "LIU/TAN vs STOEVA/STOEVA",
@@ -10676,6 +10757,15 @@
   "confirmedAt": 1796912688,
   "channel": "channel:3356970387",
   "sooka_url": "https://sooka.my/channel/Astro-Badminton-2/4fDjqPxWwRvwVB67f5QjVt/62198583"
+ },
+ "1580822": {
+  "sport": "badminton",
+  "match": "LUNDGAARD/VESTERGAARD vs KIM/SEO",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Doubles",
+  "start": 1797039000,
+  "confirmedAt": 1797004983,
+  "channel": "channel:3681698340"
  },
  "1580823": {
   "sport": "badminton",
