@@ -10339,6 +10339,15 @@
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/live-video/channel/415SnQt4cuQftXr3P3foN4"
  },
+ "1580774": {
+  "sport": "badminton",
+  "match": "WANG vs CHEN",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Singles",
+  "start": 1797141600,
+  "confirmedAt": 1797122268,
+  "channel": "channel:3681698340"
+ },
  "1580775": {
   "sport": "badminton",
   "match": "YAMAGUCHI vs WANG",
@@ -10377,6 +10386,15 @@
   "confirmedAt": 1796697781,
   "channel": "channel:3356970387",
   "sooka_url": "https://sooka.my/live-video/channel/4fDjqPxWwRvwVB67f5QjVt"
+ },
+ "1580779": {
+  "sport": "badminton",
+  "match": "FARHAN vs ANTONSEN",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Singles",
+  "start": 1797150600,
+  "confirmedAt": 1797122268,
+  "channel": "channel:3681698340"
  },
  "1580780": {
   "sport": "badminton",
@@ -10427,6 +10445,15 @@
   "confirmedAt": 1796912688,
   "channel": "channel:3356970387",
   "sooka_url": "https://sooka.my/channel/Astro-Badminton-2/4fDjqPxWwRvwVB67f5QjVt/62198583"
+ },
+ "1580785": {
+  "sport": "badminton",
+  "match": "FENG/HUANG vs GICQUEL/DELRUE",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Mixed Doubles",
+  "start": 1797153600,
+  "confirmedAt": 1797122268,
+  "channel": "channel:3681698340"
  },
  "1580786": {
   "sport": "badminton",
@@ -10506,6 +10533,15 @@
   "confirmedAt": 1796697781,
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/live-video/channel/415SnQt4cuQftXr3P3foN4"
+ },
+ "1580794": {
+  "sport": "badminton",
+  "match": "LIU/TAN vs FUKUSHIMA/MATSUMOTO",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Women's Doubles",
+  "start": 1797147600,
+  "confirmedAt": 1797122268,
+  "channel": "channel:3681698340"
  },
  "1580795": {
   "sport": "badminton",
@@ -10716,6 +10752,15 @@
   "confirmedAt": 1796912688,
   "channel": "channel:3681698340",
   "sooka_url": "https://sooka.my/channel/Astro-Badminton/415SnQt4cuQftXr3P3foN4/62198750"
+ },
+ "1580816": {
+  "sport": "badminton",
+  "match": "CHEN/LIU vs KIM/SEO",
+  "tournament": "HSBC BWF World Tour Finals 2026",
+  "event": "Men's Doubles",
+  "start": 1797144600,
+  "confirmedAt": 1797122268,
+  "channel": "channel:3681698340"
  },
  "1580817": {
   "sport": "badminton",
